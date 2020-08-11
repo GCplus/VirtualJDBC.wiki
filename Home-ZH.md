@@ -7,5 +7,8 @@
 # 项目之前的地址
 [源码地址sourceforge.net](https://sourceforge.net/p/vjdbc/code/HEAD/tree/)
 
+# 特别说明
+由于本人水平有限，难免疏漏，希望各位大佬一起来维护并提出pr和issues
+
 # 特别鸣谢
 感谢这个项目之前的维护者
